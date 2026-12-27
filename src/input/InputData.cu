@@ -111,7 +111,7 @@ namespace clip
         params.tauH = 3.0 * (params.muH / params.RhoH);
         params.tauL = 3.0 * (params.muL / params.RhoL);
         params.kConstant = 1.50 * params.sigma * params.interfaceWidth;
-        params.betaConstant = 8.0 * params.sigma / params.interfaceWidth;
+        params.betaConstant = 12.0 * params.sigma / params.interfaceWidth;
     }
 
     /**
