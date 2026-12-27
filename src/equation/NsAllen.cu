@@ -471,6 +471,10 @@ namespace clip
                 {
                     fg[dim] = (dev_rho[idx_SCALAR] - params.RhoL) * params.gravity[dim];
                 }
+                else if (params.caseType == InputData::CaseType::Jet)
+                {
+                    fg[dim] = (dev_rho[idx_SCALAR] - params.RhoL) * params.gravity[dim];
+                }
             }
 
             const CLIP_REAL Fpx = -dev_p[idx_SCALAR] * drho3 * dev_dc[idx_X];
@@ -680,6 +684,10 @@ namespace clip
                     fg[dim] = (dev_rho[idx_SCALAR] - params.RhoH) * params.gravity[dim];
                 }
                 else if (params.caseType == InputData::CaseType::Drop)
+                {
+                    fg[dim] = (dev_rho[idx_SCALAR] - params.RhoL) * params.gravity[dim];
+                }
+                else if (params.caseType == InputData::CaseType::Jet)
                 {
                     fg[dim] = (dev_rho[idx_SCALAR] - params.RhoL) * params.gravity[dim];
                 }
