@@ -1,0 +1,73 @@
+# Dripping liquid jet, case a* of Table 5 in the CLIP paper
+# We = 0.44, Re = 151, Fr = 2.60, rho* = 814, mu* = 55 (Oh = 4.4e-3)
+#
+# Lattice units. Re and We use the jet fluid (rho = 1) and the nozzle diameter D_j = 20:
+#   mu_H  = u_j D_j / Re        sigma = u_j^2 D_j / We        g = u_j^2 / (Fr^2 D_j)
+# u_j = 0.04 keeps the surface-tension force on the light phase small enough to be stable.
+
+case = jet
+
+finalStep = 170000
+outputInterval = 2000
+reportInterval = 1000
+checkpointInterval = 20000
+checkpointCopy = 1
+
+N = [120, 240, 120]
+referenceLength = 20
+referenceVelocity = 0.04
+
+We = 0.44
+Re = 151
+gravity = [0, -1.1834e-5, 0]
+mobility = 0.02
+interfaceWidth = 7
+muRatio = 55
+rhoRatio = 814
+
+
+geometry = [
+  {
+    type = "sphere"
+    center = [60, 240, 60]
+    radius = 10
+    id = 0
+  }
+]
+
+
+
+
+boundary = [
+  {
+    side = "x-"
+    type = "slip wall"
+
+  },
+  {
+    side = "x+"
+    type = "slip wall"
+
+  },
+  {
+    side = "y-"
+    type = "free convect"
+
+  },
+  {
+    side = "y+"
+    type = "velocity"
+    value = [0, -0.04, 0]
+
+  },
+  {
+    side = "z-"
+    type = "slip wall"
+
+  },
+  {
+    side = "z+"
+    type = "slip wall"
+
+  }
+]
