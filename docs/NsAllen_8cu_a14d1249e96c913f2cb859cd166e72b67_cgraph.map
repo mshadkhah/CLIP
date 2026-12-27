@@ -1,6 +1,7 @@
 <map id="clip::kernelStreaming" name="clip::kernelStreaming">
-<area shape="rect" id="Node000001" title="Streams lattice values from neighboring nodes to current node for f or g." alt="" coords="5,29,165,55"/>
-<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="51,31,43,21,47,11,62,5,85,3,115,6,126,15,123,20,113,11,85,8,63,10,51,15,49,20,55,28"/>
-<area shape="rect" id="Node000002" href="$classclip_1_1Domain.html#aefd93098e1eb64eab548417bdb281ebf" title="Computes a flattened 1D index for multi&#45;DOF data." alt="" coords="213,29,383,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,39,200,39,200,45,165,45"/>
+<area shape="rect" id="Node000001" title="Streams lattice values from neighboring nodes to current node for f or g." alt="" coords="5,32,165,60"/>
+<area shape="rect" id="Node000002" href="$classclip_1_1Domain.html#aefd93098e1eb64eab548417bdb281ebf" title="Computes a flattened 1D index for multi&#45;DOF data." alt="" coords="213,5,381,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,33,200,31,194,32,165,38"/>
+<area shape="rect" id="Node000003" href="$classclip_1_1Domain.html#acd60dbe4a215fb85f9dcd48a8224d643" title="Determines if a node lies within the domain bounds." alt="" coords="216,57,378,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,53,203,59,198,60,165,58"/>
 </map>

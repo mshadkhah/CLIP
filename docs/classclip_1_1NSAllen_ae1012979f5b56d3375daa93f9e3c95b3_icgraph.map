@@ -1,0 +1,7 @@
+<map id="clip::NSAllen::calculateVF" name="clip::NSAllen::calculateVF">
+<area shape="rect" id="Node000001" title="Calculates volume fraction force (VF) terms." alt="" coords="235,32,423,60"/>
+<area shape="rect" id="Node000002" href="$NsAllen_8cu.html#aedad68d26df71048d527a28ddff8d870" title="Applies MRT collision operator for momentum distribution f, including force correction." alt="" coords="5,5,187,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,34,187,32,187,27,222,33"/>
+<area shape="rect" id="Node000003" href="$NsAllen_8cu.html#aa10e41daef6dce572416e72c28c8c79e" title="Computes macroscopic velocity and pressure from f_post, including body forces." alt="" coords="7,57,185,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,58,186,64,185,59,222,57"/>
+</map>

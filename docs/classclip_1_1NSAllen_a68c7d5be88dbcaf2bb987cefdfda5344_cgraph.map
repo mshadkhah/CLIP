@@ -1,5 +1,5 @@
 <map id="clip::NSAllen::NSAllen" name="clip::NSAllen::NSAllen">
-<area shape="rect" id="Node000001" title="Constructor for NSAllen solver." alt="" coords="5,13,171,38"/>
-<area shape="rect" id="Node000002" href="$classclip_1_1Geometry.html#a30195543952df36ffb527b1e01565c3b" title="Returns the device&#45;side structure containing all geometry data." alt="" coords="219,5,409,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,23,205,23,205,28,171,28"/>
+<area shape="rect" id="Node000001" title="Constructor for NSAllen solver." alt="" coords="5,5,170,33"/>
+<area shape="rect" id="Node000002" href="$classclip_1_1Solver.html#a67732a41fa608d748fbbaf5516d9792c" title="Constructs a Solver and links input, domain, and geometry data." alt="" coords="218,5,360,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,17,205,19,199,19,170,22"/>
 </map>

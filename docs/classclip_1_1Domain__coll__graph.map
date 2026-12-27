@@ -1,9 +1,9 @@
 <map id="clip::Domain" name="clip::Domain">
-<area shape="rect" id="Node000001" title="Represents the simulation domain and provides indexing and boundary utility functions." alt="" coords="77,181,181,207"/>
-<area shape="rect" id="Node000002" href="$structclip_1_1Domain_1_1DomainInfo.html" title="Holds global domain metadata, including extent and boundaries." alt="" coords="5,93,193,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,131,127,180,122,182,105,132"/>
-<area shape="rect" id="Node000003" href="$classclip_1_1InputData.html" title="Reads simulation parameters from a configuration file and stores them in a structured format." alt="" coords="218,93,335,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,128,150,183,147,179,244,123"/>
-<area shape="rect" id="Node000004" href="$structclip_1_1InputData_1_1SimParams.html" title="Struct holding all simulation parameters, parsed from input." alt="" coords="177,5,376,31"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="279,45,279,93,274,93,274,45"/>
+<area shape="rect" id="Node000001" title="Represents the simulation domain and provides indexing and boundary utility functions." alt="" coords="79,207,183,234"/>
+<area shape="rect" id="Node000002" href="$structclip_1_1Domain_1_1DomainInfo.html" title="Holds global domain metadata, including extent and boundaries." alt="" coords="5,106,193,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,146,129,206,124,206,106,150"/>
+<area shape="rect" id="Node000003" href="$classclip_1_1InputData.html" title="Reads simulation parameters from a configuration file and stores them in a structured format." alt="" coords="217,106,333,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,142,152,208,149,204,241,142"/>
+<area shape="rect" id="Node000004" href="$structclip_1_1InputData_1_1SimParams.html" title="Struct holding all simulation parameters, parsed from input." alt="" coords="176,5,374,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="277,47,277,106,273,104,273,51"/>
 </map>

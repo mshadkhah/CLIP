@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['calculatevf_0',['calculatevf',['../classclip_1_1NSAllen.html#ae1012979f5b56d3375daa93f9e3c95b3',1,'clip::NSAllen::calculateVF(const WMRT::WMRTvelSet velSet, const InputData::SimParams params, CLIP_REAL gneq[q], CLIP_REAL fv[dim], CLIP_REAL tau, CLIP_REAL dcdx, CLIP_REAL dcdy, CLIP_REAL dcdz=0)'],['../classclip_1_1NSAllen.html#a531823461a7213c25230e7c20893a9f1',1,'clip::NSAllen::calculateVF(const WMRT::WMRTvelSet velSet, const InputData::SimParams params, CLIP_REAL gneq[q], CLIP_REAL fv[dim], CLIP_REAL tau, CLIP_REAL dcdx, CLIP_REAL dcdy, CLIP_REAL dcdz)']]],
+  ['calculatevf_0',['calculateVF',['../classclip_1_1NSAllen.html#ae1012979f5b56d3375daa93f9e3c95b3',1,'clip::NSAllen::calculateVF(const WMRT::WMRTvelSet velSet, const InputData::SimParams params, CLIP_REAL gneq[q], CLIP_REAL fv[dim], CLIP_REAL tau, CLIP_REAL dcdx, CLIP_REAL dcdy, CLIP_REAL dcdz=0)'],['../classclip_1_1NSAllen.html#a531823461a7213c25230e7c20893a9f1',1,'clip::NSAllen::calculateVF(const WMRT::WMRTvelSet velSet, const InputData::SimParams params, CLIP_REAL gneq[q], CLIP_REAL fv[dim], CLIP_REAL tau, CLIP_REAL dcdx, CLIP_REAL dcdy, CLIP_REAL dcdz)']]],
   ['checkpointer_1',['CheckPointer',['../classclip_1_1CheckPointer.html#ac28b2f1f65c1c010cf4a5bfaf57ea67f',1,'clip::CheckPointer']]],
   ['chemical_5fpotential_2',['Chemical_Potential',['../NsAllen_8cu.html#a75d26e8bcf2c697e0e96ab56556bc9c8',1,'clip']]],
   ['convertd2q9weighted_3',['convertD2Q9Weighted',['../classclip_1_1WMRT.html#a9df86c98becc466f03564b4a675c8668',1,'clip::WMRT']]],

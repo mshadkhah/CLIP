@@ -8,5 +8,5 @@ var searchData=
   ['getendtime_5',['getEndTime',['../classclip_1_1TimeInfo.html#a5ed4e21f8f6e5655aede0f8e8b53c70a',1,'clip::TimeInfo']]],
   ['getfinalstep_6',['getFinalStep',['../classclip_1_1TimeInfo.html#a4867499ed5b540fb6b0ad7632bd8735e',1,'clip::TimeInfo']]],
   ['getindex_7',['getIndex',['../classclip_1_1Domain.html#aefd93098e1eb64eab548417bdb281ebf',1,'clip::Domain']]],
-  ['getsiminfo_8',['getsiminfo',['../classclip_1_1TimeInfo.html#ad67c36783ea287e08c4cdc4fa007001c',1,'clip::TimeInfo::getSimInfo()'],['../classclip_1_1TimeInfo.html#a38d6486334be3481598a164dbd6e3a2b',1,'clip::TimeInfo::getSimInfo() const']]]
+  ['getsiminfo_8',['getSimInfo',['../classclip_1_1TimeInfo.html#ad67c36783ea287e08c4cdc4fa007001c',1,'clip::TimeInfo::getSimInfo()'],['../classclip_1_1TimeInfo.html#a38d6486334be3481598a164dbd6e3a2b',1,'clip::TimeInfo::getSimInfo() const']]]
 ];
